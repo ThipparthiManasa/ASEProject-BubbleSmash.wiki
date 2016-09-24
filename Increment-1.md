@@ -3,7 +3,7 @@ REVISED PROJECT GOAL AND OBJECTIVES (REVISED)
 Overall goal
 
 This project aims at gaming development in android studio for android phones and tablets. 
-The aim is to develop an interactive game for mobile platform in android studios and add new      features using the technologies we get acquainted during our course term.
+The aim is to develop an interactive game for mobile platform in android studios and add new features using the technologies we get acquainted during our course term.
  
 
 Specific objectives (problem statement)
