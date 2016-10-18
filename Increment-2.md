@@ -110,6 +110,10 @@ https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/wiki/Increment-2
 
 [[https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/blob/master/Documentation/Screenshots-Increment2/mobilelevel.png]]
  
+### Settings Page:
+
+[[https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/blob/master/Documentation/Screenshots-Increment2/settingpage.jpg]]
+
 ### Help Page:
  
 [[https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/blob/master/Documentation/Screenshots-Increment2/mobilehelp.png]]
@@ -127,6 +131,10 @@ https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/wiki/Increment-2
 [[https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/blob/master/Documentation/Screenshots-Increment2/IntermediateLevel2.PNG]]
 
 [[https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/blob/master/Documentation/Screenshots-Increment2/IntermediateLevel3.PNG]]
+
+### Expert Level Page:
+
+[[https://github.com/ManasaReddyThipparthi/ASE-BubbleSmash/blob/master/Documentation/Screenshots-Increment2/expertpage.jpg]]
  
 ### Score Page:
 
